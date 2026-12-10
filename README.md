@@ -18,6 +18,8 @@ its using an api that made by me called [Oled Desk API](https://github.com/Ereni
 
 To use this, you need to git clone this project `git clone https://github.com/Ereninki/Oled-Desk-App` and fill the **Secrets.h.example** file with the information it needs and then rename it to **Secrets.h** (btw the time api key thingy is my api's key, if you want it you can just email me eren61794@gmail.com or dm me on slack @ereninki!!). Then you just open the **oled-desk-app.ino** file with Arduino IDE and upload the code to the esp32 and boom thats it!!
 
+And you can try a demo version on wokwi [here](https://wokwi.com/projects/483034239134818305)!!!
+
 # The Wiring
 
 ![image](https://cdn.hackclub.com/01a204ec-0292-7f53-b333-ce3da45a93eb/Screenshot%202026-11-22%20232110.png)
